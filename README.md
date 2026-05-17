@@ -69,45 +69,6 @@ The dataset combines track-level metadata from both platforms, including:
 
 ---
 
-## 🚀 Getting Started
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/your-username/spotify-youtube-eda.git
-cd spotify-youtube-eda
-```
-
-### 2. Install dependencies
-```bash
-pip install pandas numpy seaborn matplotlib
-```
-
-### 3. Download the dataset
-Download the dataset from [Kaggle](https://www.kaggle.com/datasets/mohammadanalytics/youtube-spotify) and place the CSV at:
-```
-data/Spotify_Youtube Dataset.csv
-```
-Then update the path in the notebook's loading cell accordingly.
-
-### 4. Run the notebook
-```bash
-jupyter notebook spotify-youtube.ipynb
-```
-
----
-
-## 📁 Project Structure
-
-```
-spotify-youtube-eda/
-│
-├── spotify-youtube.ipynb     # Main analysis notebook
-├── data/
-│   └── Spotify_Youtube Dataset.csv
-└── README.md
-```
-
----
 
 ## 📈 Key Insights
 
@@ -117,7 +78,3 @@ spotify-youtube-eda/
 - **Danceability** clusters heavily in a few "Greatest Hits"-style albums.
 
 ---
-
-## 📄 License
-
-This project is for educational and portfolio purposes. Dataset credit goes to the original uploader on Kaggle.
